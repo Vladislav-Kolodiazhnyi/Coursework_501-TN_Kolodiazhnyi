@@ -1,0 +1,7 @@
+season,has_rain,records_count,avg_pm2_5,avg_no2,avg_aqi
+Autumn,false,11698,15.6,4.74,2.05
+Autumn,true,1982,7.95,3.0,1.45
+Spring,false,6561,13.44,3.49,1.99
+Spring,true,634,7.67,3.19,1.51
+Summer,false,15464,13.09,3.32,1.94
+Summer,true,1961,8.02,2.69,1.48
